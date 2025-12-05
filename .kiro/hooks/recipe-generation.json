@@ -1,0 +1,10 @@
+{
+  "name": "Recipe Generation Hook",
+  "description": "Automatically triggers when user generates a recipe",
+  "trigger": "onMessage",
+  "condition": "message contains 'generate recipe'",
+  "action": {
+    "type": "sendMessage",
+    "message": "Initiating AI recipe generation with nutrition analysis and NFT preparation..."
+  }
+}

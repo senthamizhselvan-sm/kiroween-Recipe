@@ -1,0 +1,27 @@
+{
+  "name": "crypto-recipe-lab",
+  "version": "1.0.0",
+  "description": "Cyberpunk blockchain recipe generator with NFT minting",
+  "scripts": {
+    "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install && cd ..",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "compile": "cd contracts && npx hardhat compile",
+    "deploy": "cd contracts && npx hardhat run scripts/deploy.js --network localhost"
+  },
+  "keywords": [
+    "blockchain",
+    "nft",
+    "recipe",
+    "ai",
+    "cyberpunk"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "hardhat": "^3.0.17"
+  },
+  "main": "verify-installation.js"
+}

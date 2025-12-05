@@ -1,0 +1,101 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Environment variables
+.env
+.env.local
+.env.production
+.env.development
+*.env
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov
+
+# Cache
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+
+# Blockchain
+artifacts/
+cache/
+typechain-types/
+deployments/
+*.tsbuildinfo
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Documentation (keep only essential)
+PRODUCTION_UPGRADE_PLAN.md
+INTEGRATION_GUIDE.md
+FIXES_AND_INTEGRATIONS_COMPLETE.md
+PRODUCTION_FEATURES_IMPLEMENTED.md
+SYSTEM_STATUS_REPORT.md
+SECURITY_FIX_SUMMARY.md
+WHATS_NEW.md
+AI_STATUS.md
+BUTTON_FIXED.md
+CHECKLIST.md
+DEPLOYMENT.md
+ENABLE_REAL_AI.md
+FILE_STRUCTURE.md
+FINAL_SUMMARY.txt
+FIXED_NOW.md
+INDEX.md
+ISSUE_RESOLVED.txt
+MISSION_ACCOMPLISHED.md
+PROJECT_COMPLETE.md
+PROJECT_SUMMARY.md
+REAL_AI_WORKING.md
+RUNNING_STATUS.txt
+START_HERE.txt
+SUCCESS.md
+TESTING.md
+VISUAL_GUIDE.md
+WORKING_NOW.md
+STYLE_FLOW_DIAGRAM.md
+STYLE_IMPLEMENTATION_GUIDE.md
+STYLE_CHEATSHEET.md
+TEST_REAL_AI.md
+
+# Keep only essential documentation
+# README.md - KEEP
+# QUICKSTART.md - KEEP
+# ARCHITECTURE.md - KEEP
+# COMPLETE_STYLE_GUIDE.md - KEEP

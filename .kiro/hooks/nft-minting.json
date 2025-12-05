@@ -1,0 +1,10 @@
+{
+  "name": "NFT Minting Hook",
+  "description": "Triggers when recipe is ready to be minted as NFT",
+  "trigger": "onMessage",
+  "condition": "message contains 'mint nft'",
+  "action": {
+    "type": "sendMessage",
+    "message": "Preparing NFT metadata and uploading to IPFS..."
+  }
+}
